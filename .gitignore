@@ -1,0 +1,17 @@
+# Environments
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Course datasets: available in the original course repository (see README)
+partidos_cebollitas.csv
+datos_preparados.csv
+datos_preparadosfinal.csv
+
+# Local copies and backups
+*.html
+.*_backup.ipynb
+
+# OS / editor
+.DS_Store
+.vscode/
